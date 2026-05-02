@@ -1,0 +1,91 @@
+/* Tailwind v4 / v3 Directives */
+@import "tailwindcss"; 
+
+:root {
+  /* Uzain's Portfolio Theme Colors */
+  --text: #4a5229;
+  --text-h: #606C38;
+  --bg: #FEFAE0;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #606C38; /* Olive */
+  --accent-bg: rgba(96, 108, 56, 0.1);
+  --accent-border: rgba(96, 108, 56, 0.5);
+  --social-bg: rgba(238, 206, 159, 0.5); /* Light Gold */
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: 'Playfair Display', serif; /* Elegant for Embroidery/Artisan */
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.1px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+/* Body & Layout Fixes */
+body {
+  margin: 0;
+  background-color: var(--bg);
+}
+
+#root {
+  width: 100%; /* Changed from 1126px to 100% for better responsiveness */
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* Typography Customization */
+h1, h2, h3, h4 {
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--text-h);
+  margin: 0;
+}
+
+h1 {
+  font-size: 3.5rem;
+  letter-spacing: -0.02em;
+  @media (max-width: 768px) {
+    font-size: 2.5rem;
+  }
+}
+
+h2 {
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+/* Utility for Code blocks */
+code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  padding: 0.2em 0.4em;
+  background: var(--code-bg);
+  border-radius: 4px;
+  color: var(--accent);
+}
+
+/* Smooth Scrolling for Anchor Links */
+html {
+  scroll-behavior: smooth;
+}
